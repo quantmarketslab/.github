@@ -1,8 +1,8 @@
-# Quant Markets Lab
+# Nymphaeris
 
 Data-driven market research for traders, builders and market analysts.
 
-Quant Markets Lab explores market regimes, backtesting, technical analysis,
+Nymphaeris explores market regimes, backtesting, technical analysis,
 Python tools, Pine Script workflows and quantitative trading education.
 
 ## Focus areas
@@ -17,7 +17,7 @@ Python tools, Pine Script workflows and quantitative trading education.
 
 ## Current stage
 
-Quant Markets Lab is currently in its early research and content-building phase.
+Nymphaeris is currently in its early research and content-building phase.
 
 The goal is to publish educational research, visual market analysis, code examples,
 and eventually build software tools around market regimes, backtesting and trading analytics.
